@@ -1,6 +1,7 @@
 import { BrowserRouter,Route,Routes } from 'react-router-dom'
 import './App.css'
 import LoginPage from './pages/auth/LoginPage'
+import { Profile } from './pages/profile/Profile'
 
 
 function App() {
@@ -11,6 +12,7 @@ function App() {
   <BrowserRouter>
   <Routes>
     <Route path='/signUp' element={<LoginPage/>}/>
+    <Route path='/profile' element={<Profile/>}/>
   </Routes>
   </BrowserRouter>
     </>
